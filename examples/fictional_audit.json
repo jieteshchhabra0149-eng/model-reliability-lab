@@ -1,0 +1,415 @@
+{
+  "protocol": {
+    "threshold": 0.405625087,
+    "calibration_f1": 0.6410958904109589,
+    "selection": "maximize calibration F1; higher threshold breaks ties",
+    "margin_selection": "fixed user-specified distance from threshold, not tuned on test",
+    "calibration_end_utc": "2025-03-21T00:04:00+00:00",
+    "test_start_utc": "2025-05-01T00:00:00+00:00",
+    "calibration_entities": 80,
+    "test_entities": 100,
+    "entity_overlap": 0,
+    "min_segment_count": 20,
+    "ece_bins": 10
+  },
+  "calibration": {
+    "classification": {
+      "n": 400,
+      "tp": 117,
+      "fp": 94,
+      "tn": 152,
+      "fn": 37,
+      "accuracy": 0.6725,
+      "precision": 0.5545023696682464,
+      "recall": 0.7597402597402597,
+      "specificity": 0.6178861788617886,
+      "f1": 0.6410958904109589,
+      "positive_rate": 0.385,
+      "predicted_positive_rate": 0.5275
+    },
+    "auc": 0.7165294055537959,
+    "calibration": {
+      "brier": 0.23147761499811217,
+      "log_loss_clipped_at_1e-15": 0.690606609827255,
+      "probability_ece": 0.14803602507000002,
+      "bins": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 81,
+          "mean_score": 0.049411117185185184,
+          "observed_rate": 0.14814814814814814
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 42,
+          "mean_score": 0.14588244252380952,
+          "observed_rate": 0.2619047619047619
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 38,
+          "mean_score": 0.2550736082894737,
+          "observed_rate": 0.18421052631578946
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 26,
+          "mean_score": 0.3429127383846154,
+          "observed_rate": 0.2692307692307692
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 39,
+          "mean_score": 0.450243781025641,
+          "observed_rate": 0.4358974358974359
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 31,
+          "mean_score": 0.5518481619677419,
+          "observed_rate": 0.6774193548387096
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 37,
+          "mean_score": 0.6471182392972974,
+          "observed_rate": 0.4864864864864865
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 30,
+          "mean_score": 0.7557234448,
+          "observed_rate": 0.5
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 26,
+          "mean_score": 0.8490546056153847,
+          "observed_rate": 0.4230769230769231
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 50,
+          "mean_score": 0.9518506482,
+          "observed_rate": 0.7
+        }
+      ]
+    },
+    "selective": {
+      "margin": 0.12,
+      "retained": 324,
+      "abstained": 76,
+      "coverage": 0.81,
+      "retained_metrics": {
+        "n": 324,
+        "tp": 94,
+        "fp": 72,
+        "tn": 128,
+        "fn": 30,
+        "accuracy": 0.6851851851851852,
+        "precision": 0.5662650602409639,
+        "recall": 0.7580645161290323,
+        "specificity": 0.64,
+        "f1": 0.6482758620689655,
+        "positive_rate": 0.38271604938271603,
+        "predicted_positive_rate": 0.5123456790123457
+      }
+    },
+    "segments": {
+      "cohort-A": {
+        "n": 295,
+        "reported": true,
+        "metrics": {
+          "n": 295,
+          "tp": 84,
+          "fp": 70,
+          "tn": 109,
+          "fn": 32,
+          "accuracy": 0.6542372881355932,
+          "precision": 0.5454545454545454,
+          "recall": 0.7241379310344828,
+          "specificity": 0.6089385474860335,
+          "f1": 0.6222222222222222,
+          "positive_rate": 0.39322033898305087,
+          "predicted_positive_rate": 0.5220338983050847
+        },
+        "auc": 0.6957715276439992,
+        "selective": {
+          "margin": 0.12,
+          "retained": 234,
+          "abstained": 61,
+          "coverage": 0.7932203389830509,
+          "retained_metrics": {
+            "n": 234,
+            "tp": 68,
+            "fp": 52,
+            "tn": 89,
+            "fn": 25,
+            "accuracy": 0.6709401709401709,
+            "precision": 0.5666666666666667,
+            "recall": 0.7311827956989247,
+            "specificity": 0.6312056737588653,
+            "f1": 0.6384976525821596,
+            "positive_rate": 0.3974358974358974,
+            "predicted_positive_rate": 0.5128205128205128
+          }
+        }
+      },
+      "cohort-B": {
+        "n": 105,
+        "reported": true,
+        "metrics": {
+          "n": 105,
+          "tp": 33,
+          "fp": 24,
+          "tn": 43,
+          "fn": 5,
+          "accuracy": 0.7238095238095238,
+          "precision": 0.5789473684210527,
+          "recall": 0.868421052631579,
+          "specificity": 0.6417910447761194,
+          "f1": 0.6947368421052632,
+          "positive_rate": 0.3619047619047619,
+          "predicted_positive_rate": 0.5428571428571428
+        },
+        "auc": 0.7674783974862529,
+        "selective": {
+          "margin": 0.12,
+          "retained": 90,
+          "abstained": 15,
+          "coverage": 0.8571428571428571,
+          "retained_metrics": {
+            "n": 90,
+            "tp": 26,
+            "fp": 20,
+            "tn": 39,
+            "fn": 5,
+            "accuracy": 0.7222222222222222,
+            "precision": 0.5652173913043478,
+            "recall": 0.8387096774193549,
+            "specificity": 0.6610169491525424,
+            "f1": 0.6753246753246753,
+            "positive_rate": 0.34444444444444444,
+            "predicted_positive_rate": 0.5111111111111111
+          }
+        }
+      }
+    }
+  },
+  "test": {
+    "classification": {
+      "n": 500,
+      "tp": 291,
+      "fp": 96,
+      "tn": 77,
+      "fn": 36,
+      "accuracy": 0.736,
+      "precision": 0.751937984496124,
+      "recall": 0.8899082568807339,
+      "specificity": 0.44508670520231214,
+      "f1": 0.8151260504201681,
+      "positive_rate": 0.654,
+      "predicted_positive_rate": 0.774
+    },
+    "auc": 0.7578441250817557,
+    "calibration": {
+      "brier": 0.1902708981572109,
+      "log_loss_clipped_at_1e-15": 0.5950245801963401,
+      "probability_ece": 0.09755732202800005,
+      "bins": [
+        {
+          "low": 0.0,
+          "high": 0.1,
+          "n": 31,
+          "mean_score": 0.05375383538709677,
+          "observed_rate": 0.12903225806451613
+        },
+        {
+          "low": 0.1,
+          "high": 0.2,
+          "n": 28,
+          "mean_score": 0.1482368895,
+          "observed_rate": 0.32142857142857145
+        },
+        {
+          "low": 0.2,
+          "high": 0.3,
+          "n": 26,
+          "mean_score": 0.2547928022692308,
+          "observed_rate": 0.3076923076923077
+        },
+        {
+          "low": 0.3,
+          "high": 0.4,
+          "n": 27,
+          "mean_score": 0.35883598970370373,
+          "observed_rate": 0.5555555555555556
+        },
+        {
+          "low": 0.4,
+          "high": 0.5,
+          "n": 23,
+          "mean_score": 0.4429851996956522,
+          "observed_rate": 0.5652173913043478
+        },
+        {
+          "low": 0.5,
+          "high": 0.6,
+          "n": 28,
+          "mean_score": 0.5576037804642857,
+          "observed_rate": 0.5
+        },
+        {
+          "low": 0.6,
+          "high": 0.7,
+          "n": 29,
+          "mean_score": 0.6426549996896552,
+          "observed_rate": 0.6206896551724138
+        },
+        {
+          "low": 0.7,
+          "high": 0.8,
+          "n": 54,
+          "mean_score": 0.7544567481666667,
+          "observed_rate": 0.7407407407407407
+        },
+        {
+          "low": 0.8,
+          "high": 0.9,
+          "n": 79,
+          "mean_score": 0.8521246663670887,
+          "observed_rate": 0.7468354430379747
+        },
+        {
+          "low": 0.9,
+          "high": 1.0,
+          "n": 175,
+          "mean_score": 0.9587948177314286,
+          "observed_rate": 0.84
+        }
+      ]
+    },
+    "selective": {
+      "margin": 0.12,
+      "retained": 438,
+      "abstained": 62,
+      "coverage": 0.876,
+      "retained_metrics": {
+        "n": 438,
+        "tp": 275,
+        "fp": 83,
+        "tn": 61,
+        "fn": 19,
+        "accuracy": 0.7671232876712328,
+        "precision": 0.7681564245810056,
+        "recall": 0.935374149659864,
+        "specificity": 0.4236111111111111,
+        "f1": 0.843558282208589,
+        "positive_rate": 0.6712328767123288,
+        "predicted_positive_rate": 0.817351598173516
+      }
+    },
+    "segments": {
+      "cohort-A": {
+        "n": 320,
+        "reported": true,
+        "metrics": {
+          "n": 320,
+          "tp": 185,
+          "fp": 59,
+          "tn": 55,
+          "fn": 21,
+          "accuracy": 0.75,
+          "precision": 0.7581967213114754,
+          "recall": 0.8980582524271845,
+          "specificity": 0.4824561403508772,
+          "f1": 0.8222222222222222,
+          "positive_rate": 0.64375,
+          "predicted_positive_rate": 0.7625
+        },
+        "auc": 0.774697666496338,
+        "selective": {
+          "margin": 0.12,
+          "retained": 282,
+          "abstained": 38,
+          "coverage": 0.88125,
+          "retained_metrics": {
+            "n": 282,
+            "tp": 178,
+            "fp": 51,
+            "tn": 43,
+            "fn": 10,
+            "accuracy": 0.7836879432624113,
+            "precision": 0.777292576419214,
+            "recall": 0.9468085106382979,
+            "specificity": 0.4574468085106383,
+            "f1": 0.8537170263788969,
+            "positive_rate": 0.6666666666666666,
+            "predicted_positive_rate": 0.8120567375886525
+          }
+        }
+      },
+      "cohort-B": {
+        "n": 180,
+        "reported": true,
+        "metrics": {
+          "n": 180,
+          "tp": 106,
+          "fp": 37,
+          "tn": 22,
+          "fn": 15,
+          "accuracy": 0.7111111111111111,
+          "precision": 0.7412587412587412,
+          "recall": 0.8760330578512396,
+          "specificity": 0.3728813559322034,
+          "f1": 0.803030303030303,
+          "positive_rate": 0.6722222222222223,
+          "predicted_positive_rate": 0.7944444444444444
+        },
+        "auc": 0.7264322734276509,
+        "selective": {
+          "margin": 0.12,
+          "retained": 156,
+          "abstained": 24,
+          "coverage": 0.8666666666666667,
+          "retained_metrics": {
+            "n": 156,
+            "tp": 97,
+            "fp": 32,
+            "tn": 18,
+            "fn": 9,
+            "accuracy": 0.7371794871794872,
+            "precision": 0.751937984496124,
+            "recall": 0.9150943396226415,
+            "specificity": 0.36,
+            "f1": 0.825531914893617,
+            "positive_rate": 0.6794871794871795,
+            "predicted_positive_rate": 0.8269230769230769
+          }
+        }
+      }
+    }
+  },
+  "drift": {
+    "feature_ks": 0.3395,
+    "score_ks": 0.36350000000000005,
+    "prevalence_delta": 0.269
+  },
+  "limitations": [
+    "Checks only supplied predictions and split IDs; cannot prove training-data provenance or eliminate leakage upstream.",
+    "Repeated samples by entity are correlated; no IID significance tests or confidence guarantees.",
+    "Probability calibration, margin selection, drift and segment metrics are descriptive, not production guarantees.",
+    "A small ECE is bin-dependent; a small KS statistic does not prove absence of drift.",
+    "Test data must remain untouched for future tuning; create a fresh evaluation window for revised policies."
+  ]
+}

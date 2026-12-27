@@ -1,0 +1,23 @@
+name: Test and reproduce fictional evaluation
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Reproduce frozen fictional example
+        run: |
+          out=$(mktemp -d)
+          python reliability.py demo "$out/predictions.csv" --seed 142
+          python reliability.py audit "$out/predictions.csv" --output "$out/audit.json" --bins 10 --margin 0.12 --min-segment 20
+          cmp examples/fictional_predictions.csv "$out/predictions.csv"
+          cmp examples/fictional_audit.json "$out/audit.json"
