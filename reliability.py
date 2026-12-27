@@ -47,7 +47,8 @@ def read_records(path: Path) -> list[Record]:
     """Require exact named columns; reject missing, extra, or malformed data."""
     records = []
     with path.open(newline="", encoding="utf-8") as handle:
-        reader = csv.DictReader(handle)
+        # Fail closed on truncated quoted fields and invalid quote closures.
+        reader = csv.DictReader(handle, strict=True)
         if reader.fieldnames != FIELDS:
             raise ValueError(f"expected exact columns: {','.join(FIELDS)}")
         for line, raw in enumerate(reader, 2):

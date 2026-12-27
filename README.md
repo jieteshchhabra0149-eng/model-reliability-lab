@@ -33,7 +33,7 @@ Exactly these UTF-8 CSV columns, in order:
 | score | Precomputed positive-class score in [0, 1]; probability metrics meaningful when scores represent probabilities |
 | feature | Example numeric monitored feature, finite |
 
-The toolkit rejects invalid/nonfinite data, duplicate entity/timestamp pairs, shared entities across splits, overlapping times, missing splits, and one-class calibration sets. The latest calibration timestamp must strictly precede the earliest test timestamp. The gate does not prove that a score-generating model never saw these rows, that the identifiers are correct, or that features were available at prediction time. Check those separately before treating a result as valid.
+The toolkit rejects malformed CSV quoting (including an unterminated final quoted field), invalid/nonfinite data, duplicate entity/timestamp pairs, shared entities across splits, overlapping times, missing splits, and one-class calibration sets. The latest calibration timestamp must strictly precede the earliest test timestamp. The gate does not prove that a score-generating model never saw these rows, that the identifiers are correct, or that features were available at prediction time. Check those separately before treating a result as valid.
 
 ## Measured fictional demonstration
 
