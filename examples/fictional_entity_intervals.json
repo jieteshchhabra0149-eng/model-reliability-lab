@@ -1,0 +1,289 @@
+{
+  "protocol": {
+    "threshold": 0.405625087,
+    "calibration_f1": 0.6410958904109589,
+    "margin": 0.12,
+    "selection": "same calibration-only F1 policy as descriptive audit; frozen for all replicates",
+    "calibration_entities": 80,
+    "test_entities": 100,
+    "window_start_utc": "2025-05-01T00:00:00+00:00",
+    "window_end_utc": "2025-08-08T00:04:00+00:00",
+    "sampling": "n test entities with replacement; all observations per drawn entity retained",
+    "cohort_sampling": "independent streams, each segment's entities sampled within segment",
+    "estimand": "observation-weighted ratio, not average per-entity ratio",
+    "confidence_level_nominal": 0.95,
+    "method": "conditional percentile bootstrap; linear interpolation; undefined draws excluded",
+    "replicates": 1000,
+    "seed": 142,
+    "min_segment_observations": 20,
+    "min_supporting_entities": 20,
+    "min_valid_resample_fraction": 0.9,
+    "cluster_draws_upper_bound": 200000
+  },
+  "test_overall": {
+    "observations": 500,
+    "entities": 100,
+    "eligible": true,
+    "reason": null,
+    "metrics": {
+      "accuracy": {
+        "point_estimate": 0.736,
+        "supporting_entities": 100,
+        "interval": {
+          "lower": 0.69795,
+          "upper": 0.772
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "precision": {
+        "point_estimate": 0.751937984496124,
+        "supporting_entities": 100,
+        "interval": {
+          "lower": 0.7046486729406788,
+          "upper": 0.795919652495759
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "recall": {
+        "point_estimate": 0.8899082568807339,
+        "supporting_entities": 99,
+        "interval": {
+          "lower": 0.8584884788779429,
+          "upper": 0.922361587063611
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "specificity": {
+        "point_estimate": 0.44508670520231214,
+        "supporting_entities": 86,
+        "interval": {
+          "lower": 0.37352646351242985,
+          "upper": 0.51282722513089
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "f1": {
+        "point_estimate": 0.8151260504201681,
+        "supporting_entities": 100,
+        "interval": {
+          "lower": 0.7829816396786944,
+          "upper": 0.8446943108210643
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "coverage": {
+        "point_estimate": 0.876,
+        "supporting_entities": 100,
+        "interval": {
+          "lower": 0.85,
+          "upper": 0.902
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      },
+      "retained_accuracy": {
+        "point_estimate": 0.7671232876712328,
+        "supporting_entities": 100,
+        "interval": {
+          "lower": 0.7235870133263652,
+          "upper": 0.8054408445093614
+        },
+        "valid_replicates": 1000,
+        "undefined_replicates": 0,
+        "reason": null
+      }
+    }
+  },
+  "test_segments": {
+    "cohort-A": {
+      "observations": 320,
+      "entities": 64,
+      "eligible": true,
+      "reason": null,
+      "metrics": {
+        "accuracy": {
+          "point_estimate": 0.75,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.7,
+            "upper": 0.796875
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "precision": {
+          "point_estimate": 0.7581967213114754,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.6974694026988388,
+            "upper": 0.811728716591239
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "recall": {
+          "point_estimate": 0.8980582524271845,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.8564343269433327,
+            "upper": 0.933058878032345
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "specificity": {
+          "point_estimate": 0.4824561403508772,
+          "supporting_entities": 56,
+          "interval": {
+            "lower": 0.4,
+            "upper": 0.5700934579439252
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "f1": {
+          "point_estimate": 0.8222222222222222,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.7787956666988924,
+            "upper": 0.8590444277814229
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "coverage": {
+          "point_estimate": 0.88125,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.85,
+            "upper": 0.909375
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "retained_accuracy": {
+          "point_estimate": 0.7836879432624113,
+          "supporting_entities": 64,
+          "interval": {
+            "lower": 0.7319568952637083,
+            "upper": 0.8297120721554117
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        }
+      }
+    },
+    "cohort-B": {
+      "observations": 180,
+      "entities": 36,
+      "eligible": true,
+      "reason": null,
+      "metrics": {
+        "accuracy": {
+          "point_estimate": 0.7111111111111111,
+          "supporting_entities": 36,
+          "interval": {
+            "lower": 0.6444444444444445,
+            "upper": 0.7779166666666666
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "precision": {
+          "point_estimate": 0.7412587412587412,
+          "supporting_entities": 36,
+          "interval": {
+            "lower": 0.6590422077922078,
+            "upper": 0.8169168294438162
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "recall": {
+          "point_estimate": 0.8760330578512396,
+          "supporting_entities": 35,
+          "interval": {
+            "lower": 0.8145161290322581,
+            "upper": 0.9338842975206612
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "specificity": {
+          "point_estimate": 0.3728813559322034,
+          "supporting_entities": 30,
+          "interval": {
+            "lower": 0.25919669669669676,
+            "upper": 0.49180978402289877
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "f1": {
+          "point_estimate": 0.803030303030303,
+          "supporting_entities": 36,
+          "interval": {
+            "lower": 0.7415522263836871,
+            "upper": 0.8541127625427395
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "coverage": {
+          "point_estimate": 0.8666666666666667,
+          "supporting_entities": 36,
+          "interval": {
+            "lower": 0.8111111111111111,
+            "upper": 0.9111111111111111
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        },
+        "retained_accuracy": {
+          "point_estimate": 0.7371794871794872,
+          "supporting_entities": 36,
+          "interval": {
+            "lower": 0.6602564102564102,
+            "upper": 0.8074593884376493
+          },
+          "valid_replicates": 1000,
+          "undefined_replicates": 0,
+          "reason": null
+        }
+      }
+    }
+  },
+  "limitations": [
+    "Conditional on the already selected calibration policy and fixed margin; calibration/model-selection uncertainty is not propagated.",
+    "Resampling treats test entities as independent draws; cross-entity/time dependence and future distribution shift may invalidate coverage.",
+    "Percentile intervals are finite-sample descriptive uncertainty estimates, not guaranteed 95% coverage, p-values, or deployment/fairness guarantees.",
+    "Support guards count distinct entities with nonzero ratio denominators; they are not proof of privacy, representativeness or statistical power.",
+    "Separate segment intervals are marginal; entities may appear in multiple segments, so do not treat these intervals as intervals for cohort differences.",
+    "Undefined resample ratios are excluded and counted; coverage may be misleading under rare events or small supports.",
+    "Decision policy and interval settings are fixed before resampling; support is checked descriptively. Do not tune based on this test output."
+  ]
+}
