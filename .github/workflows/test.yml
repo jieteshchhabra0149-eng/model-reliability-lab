@@ -21,3 +21,5 @@ jobs:
           python reliability.py audit "$out/predictions.csv" --output "$out/audit.json" --bins 10 --margin 0.12 --min-segment 20
           cmp examples/fictional_predictions.csv "$out/predictions.csv"
           cmp examples/fictional_audit.json "$out/audit.json"
+          python entity_intervals.py "$out/predictions.csv" --output "$out/entity_intervals.json" --margin 0.12 --min-segment 20 --min-entities 20 --replicates 1000 --seed 142
+          cmp examples/fictional_entity_intervals.json "$out/entity_intervals.json"
